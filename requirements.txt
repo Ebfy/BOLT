@@ -1,0 +1,15 @@
+# BOLT Implementation Requirements
+# Python 3.8+
+
+# Note: This is a research prototype using simplified cryptographic operations
+# For production, you would need proper pairing libraries like:
+# - py_ecc (Ethereum's pairing library)
+# - charm-crypto (Academic cryptography library)
+# - miracl (Commercial pairing library)
+
+# Current implementation uses only Python standard library
+# No external dependencies required for basic testing!
+
+# Optional (for enhanced functionality):
+# numpy>=1.21.0  # For numerical operations (optional)
+# matplotlib>=3.5.0  # For generating figures (optional)
